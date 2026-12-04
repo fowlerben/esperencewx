@@ -102,7 +102,7 @@
       "lsid": 551508,
       "data": [
         {
-          "battery_voltage": 5093,
+          "battery_voltage": 5095,
           "wifi_rssi": -77,
           "network_error": null,
           "ip_v4_gateway": "192.168.1.1",
@@ -110,24 +110,24 @@
           "bgn": null,
           "firmware_version": 1636079858,
           "tz_offset": 39600,
-          "local_api_queries": 4198,
-          "rx_bytes": 186366,
+          "local_api_queries": 4200,
+          "rx_bytes": 187022,
           "health_version": 1,
           "radio_version": 654705920,
           "ip_address_type": 1,
-          "link_uptime": 325247,
-          "input_voltage": 4554,
-          "tx_bytes": 3972172,
+          "link_uptime": 326147,
+          "input_voltage": 4551,
+          "tx_bytes": 4025841,
           "ip_v4_netmask": "255.255.255.0",
-          "rapid_records_sent": 242827,
-          "uptime": 35385786,
-          "touchpad_wakeups": 58,
+          "rapid_records_sent": 242888,
+          "uptime": 35386686,
+          "touchpad_wakeups": 53,
           "ip_v4_address": "192.168.1.104",
           "bootloader_version": 1550707628,
           "espressif_version": 1534381024,
           "dns_type_used": null,
           "network_type": 1,
-          "ts": 1796409000
+          "ts": 1796409900
         }
       ],
       "sensor_type": 504,
@@ -315,6 +315,6 @@
       "data_structure_type": 18
     }
   ],
-  "generated_at": 1796409697,
+  "generated_at": 1796409992,
   "station_id": 144429
 }
