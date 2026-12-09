@@ -103,7 +103,7 @@
       "data": [
         {
           "battery_voltage": 5088,
-          "wifi_rssi": -77,
+          "wifi_rssi": -76,
           "network_error": null,
           "ip_v4_gateway": "192.168.1.1",
           "bluetooth_version": null,
@@ -111,23 +111,23 @@
           "firmware_version": 1636079858,
           "tz_offset": 39600,
           "local_api_queries": 4252,
-          "rx_bytes": 384588,
+          "rx_bytes": 385051,
           "health_version": 1,
           "radio_version": 654705920,
           "ip_address_type": 1,
-          "link_uptime": 227647,
-          "input_voltage": 4578,
-          "tx_bytes": 8557328,
+          "link_uptime": 228547,
+          "input_voltage": 4580,
+          "tx_bytes": 8562652,
           "ip_v4_netmask": "255.255.255.0",
           "rapid_records_sent": 245469,
-          "uptime": 35815984,
-          "touchpad_wakeups": 64,
+          "uptime": 35816884,
+          "touchpad_wakeups": 50,
           "ip_v4_address": "192.168.1.101",
           "bootloader_version": 1550707628,
           "espressif_version": 1534381024,
           "dns_type_used": null,
           "network_type": 1,
-          "ts": 1796839200
+          "ts": 1796840100
         }
       ],
       "sensor_type": 504,
@@ -315,6 +315,6 @@
       "data_structure_type": 18
     }
   ],
-  "generated_at": 1796839910,
+  "generated_at": 1796840189,
   "station_id": 144429
 }
