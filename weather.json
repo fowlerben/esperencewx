@@ -6,9 +6,9 @@
       "data": [
         {
           "rx_state": null,
-          "wind_speed_hi_last_2_min": 4,
+          "wind_speed_hi_last_2_min": 2,
           "hum": 92.4,
-          "wind_dir_at_hi_speed_last_10_min": 144,
+          "wind_dir_at_hi_speed_last_10_min": 135,
           "wind_chill": 54.5,
           "rain_rate_hi_last_15_min_clicks": 0,
           "thw_index": 54.7,
@@ -16,14 +16,14 @@
           "rain_size": 2,
           "uv_index": 0,
           "tz_offset": 39600,
-          "wind_speed_last": 2,
+          "wind_speed_last": 1,
           "rainfall_last_60_min_clicks": 0,
           "wet_bulb": 53.2,
           "rainfall_monthly_clicks": 13,
-          "wind_speed_avg_last_10_min": 2.25,
-          "wind_dir_at_hi_speed_last_2_min": 135,
+          "wind_speed_avg_last_10_min": 1.81,
+          "wind_dir_at_hi_speed_last_2_min": 117,
           "rainfall_daily_in": 0,
-          "wind_dir_last": 130,
+          "wind_dir_last": 135,
           "rainfall_daily_mm": 0,
           "rain_storm_last_clicks": 13,
           "tx_id": 1,
@@ -40,7 +40,7 @@
           "rain_storm_in": 0,
           "rain_storm_last_end_at": 1796655661,
           "rain_storm_mm": 0,
-          "wind_dir_scalar_avg_last_2_min": 132,
+          "wind_dir_scalar_avg_last_2_min": 134,
           "heat_index": 54.7,
           "rainfall_last_24_hr_in": 0,
           "rainfall_last_60_min_mm": 0,
@@ -52,13 +52,13 @@
           "wind_speed_hi_last_10_min": 4,
           "rainfall_last_15_min_clicks": 0,
           "rainfall_year_mm": 666.8,
-          "wind_dir_scalar_avg_last_1_min": 134,
+          "wind_dir_scalar_avg_last_1_min": 132,
           "temp": 54.5,
-          "wind_speed_avg_last_2_min": 2.18,
+          "wind_speed_avg_last_2_min": 0.87,
           "solar_rad": 0,
           "rainfall_monthly_mm": 2.6,
           "rain_storm_last_mm": 2.6,
-          "wind_speed_avg_last_1_min": 2.06,
+          "wind_speed_avg_last_1_min": 0.62,
           "thsw_index": 52.7,
           "rainfall_monthly_in": 0.10236221,
           "rain_rate_last_mm": 0,
@@ -68,7 +68,7 @@
           "rain_rate_last_in": 0,
           "rain_rate_hi_last_15_min_mm": 0,
           "rain_rate_hi_last_15_min_in": 0,
-          "ts": 1797011752
+          "ts": 1797012052
         }
       ],
       "sensor_type": 46,
@@ -84,7 +84,7 @@
           "moist_soil_4": null,
           "moist_soil_3": null,
           "wet_leaf_2": null,
-          "wet_leaf_1": 1.8,
+          "wet_leaf_1": 1.7,
           "tx_id": 5,
           "temp_1": 53.9,
           "temp_2": 53.7,
@@ -92,7 +92,7 @@
           "tz_offset": 39600,
           "temp_3": 54,
           "temp_4": null,
-          "ts": 1797011752
+          "ts": 1797012052
         }
       ],
       "sensor_type": 56,
@@ -103,7 +103,7 @@
       "data": [
         {
           "battery_voltage": 5088,
-          "wifi_rssi": -75,
+          "wifi_rssi": -76,
           "network_error": null,
           "ip_v4_gateway": "192.168.1.1",
           "bluetooth_version": null,
@@ -111,23 +111,23 @@
           "firmware_version": 1636079858,
           "tz_offset": 39600,
           "local_api_queries": 4261,
-          "rx_bytes": 462464,
+          "rx_bytes": 462860,
           "health_version": 1,
           "radio_version": 654705920,
           "ip_address_type": 1,
-          "link_uptime": 399545,
-          "input_voltage": 4584,
-          "tx_bytes": 9939000,
+          "link_uptime": 400445,
+          "input_voltage": 4582,
+          "tx_bytes": 9944278,
           "ip_v4_netmask": "255.255.255.0",
           "rapid_records_sent": 245949,
-          "uptime": 35987882,
-          "touchpad_wakeups": 50,
+          "uptime": 35988782,
+          "touchpad_wakeups": 66,
           "ip_v4_address": "192.168.1.101",
           "bootloader_version": 1550707628,
           "espressif_version": 1534381024,
           "dns_type_used": null,
           "network_type": 1,
-          "ts": 1797011100
+          "ts": 1797012000
         }
       ],
       "sensor_type": 504,
@@ -138,9 +138,9 @@
       "data": [
         {
           "rx_state": 0,
-          "wind_speed_hi_last_2_min": 4,
+          "wind_speed_hi_last_2_min": 2,
           "hum": null,
-          "wind_dir_at_hi_speed_last_10_min": 144,
+          "wind_dir_at_hi_speed_last_10_min": 135,
           "wind_chill": null,
           "rain_rate_hi_last_15_min_clicks": 0,
           "thw_index": null,
@@ -148,14 +148,14 @@
           "rain_size": 1,
           "uv_index": null,
           "tz_offset": 39600,
-          "wind_speed_last": 2,
+          "wind_speed_last": 1,
           "rainfall_last_60_min_clicks": 0,
           "wet_bulb": null,
           "rainfall_monthly_clicks": 0,
-          "wind_speed_avg_last_10_min": 2.25,
-          "wind_dir_at_hi_speed_last_2_min": 135,
+          "wind_speed_avg_last_10_min": 1.81,
+          "wind_dir_at_hi_speed_last_2_min": 117,
           "rainfall_daily_in": 0,
-          "wind_dir_last": 130,
+          "wind_dir_last": 135,
           "rainfall_daily_mm": 0,
           "rain_storm_last_clicks": null,
           "tx_id": 3,
@@ -172,7 +172,7 @@
           "rain_storm_in": null,
           "rain_storm_last_end_at": null,
           "rain_storm_mm": null,
-          "wind_dir_scalar_avg_last_2_min": 132,
+          "wind_dir_scalar_avg_last_2_min": 134,
           "heat_index": null,
           "rainfall_last_24_hr_in": 0,
           "rainfall_last_60_min_mm": 0,
@@ -184,13 +184,13 @@
           "wind_speed_hi_last_10_min": 4,
           "rainfall_last_15_min_clicks": 0,
           "rainfall_year_mm": 0,
-          "wind_dir_scalar_avg_last_1_min": 134,
+          "wind_dir_scalar_avg_last_1_min": 132,
           "temp": null,
-          "wind_speed_avg_last_2_min": 2.18,
+          "wind_speed_avg_last_2_min": 0.87,
           "solar_rad": 0,
           "rainfall_monthly_mm": 0,
           "rain_storm_last_mm": null,
-          "wind_speed_avg_last_1_min": 2.06,
+          "wind_speed_avg_last_1_min": 0.62,
           "thsw_index": null,
           "rainfall_monthly_in": 0,
           "rain_rate_last_mm": 0,
@@ -200,7 +200,7 @@
           "rain_rate_last_in": 0,
           "rain_rate_hi_last_15_min_mm": 0,
           "rain_rate_hi_last_15_min_in": 0,
-          "ts": 1797011752
+          "ts": 1797012052
         }
       ],
       "sensor_type": 55,
@@ -210,12 +210,12 @@
       "lsid": 551509,
       "data": [
         {
-          "bar_absolute": 29.535,
+          "bar_absolute": 29.537,
           "tz_offset": 39600,
-          "bar_sea_level": 29.934,
+          "bar_sea_level": 29.936,
           "bar_offset": 0.012,
-          "bar_trend": -0.04,
-          "ts": 1797011752
+          "bar_trend": -0.041,
+          "ts": 1797012052
         }
       ],
       "sensor_type": 242,
@@ -225,12 +225,12 @@
       "lsid": 551510,
       "data": [
         {
-          "temp_in": 72.9,
+          "temp_in": 72.8,
           "tz_offset": 39600,
-          "heat_index_in": 72.1,
+          "heat_index_in": 71.9,
           "dew_point_in": 51.5,
-          "ts": 1797011752,
-          "hum_in": 47
+          "ts": 1797012052,
+          "hum_in": 47.1
         }
       ],
       "sensor_type": 243,
@@ -315,6 +315,6 @@
       "data_structure_type": 18
     }
   ],
-  "generated_at": 1797011780,
+  "generated_at": 1797012123,
   "station_id": 144429
 }
