@@ -111,23 +111,23 @@
           "firmware_version": 1636079858,
           "tz_offset": 39600,
           "local_api_queries": 4316,
-          "rx_bytes": 636517,
+          "rx_bytes": 636913,
           "health_version": 1,
           "radio_version": 654705920,
           "ip_address_type": 1,
-          "link_uptime": 776645,
-          "input_voltage": 4591,
-          "tx_bytes": 14142800,
+          "link_uptime": 777545,
+          "input_voltage": 4560,
+          "tx_bytes": 14148078,
           "ip_v4_netmask": "255.255.255.0",
           "rapid_records_sent": 248510,
-          "uptime": 36364982,
+          "uptime": 36365882,
           "touchpad_wakeups": 18,
           "ip_v4_address": "192.168.1.101",
           "bootloader_version": 1550707628,
           "espressif_version": 1534381024,
           "dns_type_used": null,
           "network_type": 1,
-          "ts": 1797388200
+          "ts": 1797389100
         }
       ],
       "sensor_type": 504,
@@ -315,6 +315,6 @@
       "data_structure_type": 18
     }
   ],
-  "generated_at": 1797388890,
+  "generated_at": 1797389179,
   "station_id": 144429
 }
